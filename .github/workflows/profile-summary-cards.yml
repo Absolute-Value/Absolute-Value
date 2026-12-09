@@ -14,9 +14,11 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release/4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          # 非公開リポジトリも集計する場合は METRICS_TOKEN (PAT) を Secrets に登録
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          # 非公開リポジトリも集計する場合は SUMMARY_GITHUB_TOKEN (PAT) を Secrets に登録
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
+          UTC_OFFSET: 9
