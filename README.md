@@ -8,6 +8,7 @@
 ![profile_detailed](./profile-summary-card-output/tokyonight/0-profile-details.svg)
 
 <p align="left"> 
+  <img alt="Repos per Language" height="200px" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
   <img alt="Top Languages" height="200px" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
   <img alt="github stats" height="200px" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 </p>
