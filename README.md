@@ -5,9 +5,9 @@
 <!-- profile counter -->
 
 <!-- activity graphs -->
-![profile_detailed](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Absolute-Value&theme=tokyonight&count_private=true)
+![profile_detailed](./profile-summary-card-output/tokyonight/0-profile-details.svg)
 
 <p align="left"> 
-  <img alt="Top Languages" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Absolute-Value&layout=compact&count_private=true&show_icons=true&theme=tokyonight" />
-  <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=Absolute-Value&count_private=true&show_icons=true&theme=tokyonight" />
+  <img alt="Top Languages" height="200px" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img alt="github stats" height="200px" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 </p>
