@@ -1,6 +1,3 @@
-<!-- pacman -->
-![Pac-Man animation](./profile-pacman/pacman-contribution-graph-dark.svg)
-
 <!-- badges -->
 <p align="left">
   <a href="https://absolute-value.github.io"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-absolute--value.github.io-7aa2f7?style=for-the-badge&logo=homeassistant&logoColor=white&labelColor=1a1b27" /></a>
@@ -9,6 +6,9 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Absolute-Value&style=for-the-badge&label=Profile+Views&color=9ece6a" />
 </p>
 <!-- profile counter -->
+
+<!-- pacman -->
+![Pac-Man animation](./profile-pacman/pacman-contribution-graph-dark.svg)
 
 <!-- tech stack -->
 <p align="left">
