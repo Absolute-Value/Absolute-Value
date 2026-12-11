@@ -2,8 +2,8 @@ name: GitHub-Profile-Visuals
 
 on:
   schedule:
-    # 毎日 0:30 UTC (9:30 JST) に実行（profile-summary-cards と時間をずらす）
-    - cron: "30 0 * * *"
+    # 毎日 0:00 UTC (9:00 JST) に実行
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,9 +16,19 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: Generate 3D contrib & Pac-Man
+    name: Generate summary cards, 3D contrib & Pac-Man
     steps:
       - uses: actions/checkout@v7
+
+      # 統計カード（プッシュは最後の Commit & Push でまとめて行う）
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          # 非公開リポジトリも集計する場合は SUMMARY_GITHUB_TOKEN (PAT) を Secrets に登録
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: 9
+          AUTO_PUSH: false
 
       # 3D コントリビューショングラフ
       - uses: yoshi389111/github-profile-3d-contrib@latest
@@ -41,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib profile-pacman
+          git add profile-summary-card-output profile-3d-contrib profile-pacman
           if git commit -m "Generate profile visuals"; then
             git pull --rebase
             git push
