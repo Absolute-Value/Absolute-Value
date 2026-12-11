@@ -23,3 +23,6 @@
 
 <!-- snake -->
 ![Snake animation](./profile-snake/github-snake-tokyonight.svg)
+
+<!-- pacman -->
+![Pac-Man animation](./profile-pacman/pacman-contribution-graph-dark.svg)
