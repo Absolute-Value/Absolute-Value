@@ -16,13 +16,19 @@
 </p>
 
 <!-- activity graphs -->
-![profile_detailed](./profile-summary-card-output/tokyonight/0-profile-details.svg)
-
-<p align="left"> 
-  <img alt="Repos per Language" height="200px" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img alt="Top Languages" height="200px" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-  <img alt="github stats" height="200px" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+<p align="center">
+  <img alt="Profile details" width="99%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+</p>
+<p align="center">
+  <img alt="Repos per Language" width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img alt="Top Languages by Commit" width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</p>
+<p align="center">
+  <img alt="GitHub stats" width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img alt="Productive time" width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
 </p>
 
 <!-- 3D contribution graph -->
-![3D Contributions](./profile-3d-contrib/profile-night-view.svg)
+<p align="center">
+  <img alt="3D Contributions" width="99%" src="./profile-3d-contrib/profile-night-view.svg" />
+</p>
