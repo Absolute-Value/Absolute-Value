@@ -26,6 +26,3 @@
 
 <!-- 3D contribution graph -->
 ![3D Contributions](./profile-3d-contrib/profile-night-view.svg)
-
-<!-- snake -->
-![Snake animation](./profile-snake/github-snake-tokyonight.svg)

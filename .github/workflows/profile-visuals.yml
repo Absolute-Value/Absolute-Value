@@ -16,16 +16,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: Generate snake, 3D contrib & Pac-Man
+    name: Generate 3D contrib & Pac-Man
     steps:
       - uses: actions/checkout@v7
-
-      # 草を食べる蛇のアニメーション（tokyonight 配色）
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile-snake/github-snake-tokyonight.svg?color_snake=#f7768e&color_dots=#1f2335,#394b70,#3d59a1,#7aa2f7,#bb9af7
 
       # 3D コントリビューショングラフ
       - uses: yoshi389111/github-profile-3d-contrib@latest
@@ -48,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-snake profile-3d-contrib profile-pacman
+          git add profile-3d-contrib profile-pacman
           if git commit -m "Generate profile visuals"; then
             git pull --rebase
             git push
