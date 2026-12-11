@@ -6,7 +6,7 @@
 
 <!-- tech stack -->
 <p align="left">
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=python,java,cs,js,html,css,git,github,vscode&theme=dark" />
 </p>
 
 <!-- activity graphs -->
