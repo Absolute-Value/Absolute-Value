@@ -29,6 +29,8 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: 9
           AUTO_PUSH: false
+          # README で使っている tokyonight テーマだけを生成する
+          THEME: tokyonight
 
       # 3D コントリビューショングラフ
       - uses: yoshi389111/github-profile-3d-contrib@latest
