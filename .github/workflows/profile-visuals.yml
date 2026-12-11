@@ -32,11 +32,12 @@ jobs:
           # README で使っている tokyonight テーマだけを生成する
           THEME: tokyonight
 
-      # 3D コントリビューショングラフ
+      # 3D コントリビューショングラフ（README で使っている night-view だけを生成する）
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-contrib/night-view.json
 
       # 草の上を走り回る Pac-Man のアニメーション（dist/ に light / dark 版を出力）
       - uses: abozanona/pacman-contribution-graph@main
