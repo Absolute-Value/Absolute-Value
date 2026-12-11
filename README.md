@@ -2,9 +2,12 @@
 ![Pac-Man animation](./profile-pacman/pacman-contribution-graph-dark.svg)
 
 <!-- badges -->
-[![https://absolue-value.github.io/resume](https://img.shields.io/static/v1?label=&message=MyHomePage&color=red&style=flat&logoColor=white&logo=homeassistant)](https://absolute-value.github.io)
-[![Twitter_shields](https://img.shields.io/twitter/follow/jky_kei?style=social)](https://twitter.com/jky_kei)
-![](https://komarev.com/ghpvc/?username=Absolute-Value) 
+<p align="left">
+  <a href="https://absolute-value.github.io"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-absolute--value.github.io-7aa2f7?style=for-the-badge&logo=homeassistant&logoColor=white&labelColor=1a1b27" /></a>
+  <a href="https://x.com/jky_kei"><img alt="X" src="https://img.shields.io/badge/X-@jky__kei-bb9af7?style=for-the-badge&logo=x&logoColor=white&labelColor=1a1b27" /></a>
+  <a href="https://github.com/Absolute-Value?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Absolute-Value?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1b27&color=f7768e" /></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Absolute-Value&style=for-the-badge&label=Profile+Views&color=9ece6a" />
+</p>
 <!-- profile counter -->
 
 <!-- tech stack -->
