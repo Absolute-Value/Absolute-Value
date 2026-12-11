@@ -4,6 +4,11 @@
 ![](https://komarev.com/ghpvc/?username=Absolute-Value) 
 <!-- profile counter -->
 
+<!-- tech stack -->
+<p align="left">
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark" />
+</p>
+
 <!-- activity graphs -->
 ![profile_detailed](./profile-summary-card-output/tokyonight/0-profile-details.svg)
 
@@ -12,3 +17,9 @@
   <img alt="Top Languages" height="200px" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
   <img alt="github stats" height="200px" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 </p>
+
+<!-- 3D contribution graph -->
+![3D Contributions](./profile-3d-contrib/profile-night-view.svg)
+
+<!-- snake -->
+![Snake animation](./profile-snake/github-snake-tokyonight.svg)
