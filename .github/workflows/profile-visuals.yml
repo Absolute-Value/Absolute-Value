@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: Generate snake & 3D contrib
+    name: Generate snake, 3D contrib & Pac-Man
     steps:
       - uses: actions/checkout@v7
 
@@ -33,11 +33,22 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # 草の上を走り回る Pac-Man のアニメーション（dist/ に light / dark 版を出力）
+      - uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+
+      - name: Copy Pac-Man SVG
+        run: |
+          mkdir -p profile-pacman
+          cp dist/pacman-contribution-graph-dark.svg profile-pacman/
+
       - name: Commit & Push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-snake profile-3d-contrib
+          git add profile-snake profile-3d-contrib profile-pacman
           if git commit -m "Generate profile visuals"; then
             git pull --rebase
             git push
